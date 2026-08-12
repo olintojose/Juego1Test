@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://ccjk2dmxj272q"]
+
+[ext_resource type="Texture2D" uid="uid://cgpuv2tx6rvhh" path="res://icon.svg" id="1_r4d2c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dk6op"]
+size = Vector2(114, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rq3p8"]
+size = Vector2(123, 127)
+
+[node name="PruebasFisicas" type="Node" unique_id=1113110480]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=737261687]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1216532301]
+position = Vector2(85, -98)
+texture = ExtResource("1_r4d2c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=560326878]
+position = Vector2(86, -98)
+shape = SubResource("RectangleShape2D_dk6op")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1034530960]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=558550469]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1858339643]
+modulate = Color(0.2901961, 0.87058824, 0.07058824, 1)
+position = Vector2(117, 50)
+texture = ExtResource("1_r4d2c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=205544396]
+position = Vector2(116.5, 49.5)
+shape = SubResource("RectangleShape2D_rq3p8")
