@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://c7moneda9col1x"]
 
 [ext_resource type="Script" path="res://Escenas/Moneda/moneda.gd" id="1_mon"]
-[ext_resource type="Texture2D" uid="uid://cgpuv2tx6rvhh" path="res://icon.svg" id="2_ico"]
+[ext_resource type="Texture2D" path="res://sprites/moneda.png" id="2_ico"]
 [ext_resource type="AudioStream" uid="uid://c31k8lrprp1m7" path="res://sonidos/sonido_moneda.wav" id="3_snd"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mon"]
@@ -11,8 +11,6 @@ radius = 8.0
 script = ExtResource("1_mon")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-modulate = Color(1, 0.84, 0, 1)
-scale = Vector2(0.125, 0.125)
 texture = ExtResource("2_ico")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]

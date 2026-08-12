@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=4 uid="uid://bm7ynf8ht1xr8"]
+[gd_scene load_steps=12 format=4 uid="uid://bm7ynf8ht1xr8"]
 
 [ext_resource type="PackedScene" uid="uid://q18cexxip2j8" path="res://Escenas/Bordes/bordes.tscn" id="1_w02sk"]
 [ext_resource type="TileSet" uid="uid://dnahkmnbclurl" path="res://tile_sets/mazmorra.tres" id="2_h0ibw"]
@@ -9,6 +9,7 @@
 [ext_resource type="Script" path="res://Escenas/ZonaMuerte/zona_muerte.gd" id="7_dz"]
 [ext_resource type="PackedScene" uid="uid://cenemigo1pat" path="res://Escenas/Enemigo/enemigo.tscn" id="8_en"]
 [ext_resource type="PackedScene" uid="uid://cmeta1compl" path="res://Escenas/Meta/meta.tscn" id="9_meta"]
+[ext_resource type="PackedScene" uid="uid://cctrl1touch" path="res://Escenas/Controles/controles.tscn" id="10_ctrl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dz"]
 size = Vector2(480, 24)
@@ -61,3 +62,5 @@ position = Vector2(16, 64)
 
 [node name="Meta" parent="." instance=ExtResource("9_meta")]
 position = Vector2(128, 60)
+
+[node name="Controles" parent="." instance=ExtResource("10_ctrl")]

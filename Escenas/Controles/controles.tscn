@@ -1,0 +1,33 @@
+[gd_scene load_steps=9 format=3 uid="uid://cctrl1touch"]
+
+[ext_resource type="Script" path="res://Escenas/Controles/controles.gd" id="1_c"]
+[ext_resource type="Texture2D" path="res://sprites/boton_izq.png" id="2_izq"]
+[ext_resource type="Texture2D" path="res://sprites/boton_izq_p.png" id="3_izqp"]
+[ext_resource type="Texture2D" path="res://sprites/boton_der.png" id="4_der"]
+[ext_resource type="Texture2D" path="res://sprites/boton_der_p.png" id="5_derp"]
+[ext_resource type="Texture2D" path="res://sprites/boton_salto.png" id="6_sal"]
+[ext_resource type="Texture2D" path="res://sprites/boton_salto_p.png" id="7_salp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_btn"]
+radius = 58.0
+
+[node name="Controles" type="CanvasLayer"]
+script = ExtResource("1_c")
+
+[node name="Izquierda" type="TouchScreenButton" parent="."]
+texture_normal = ExtResource("2_izq")
+texture_pressed = ExtResource("3_izqp")
+shape = SubResource("CircleShape2D_btn")
+action = &"mover_izquierda"
+
+[node name="Derecha" type="TouchScreenButton" parent="."]
+texture_normal = ExtResource("4_der")
+texture_pressed = ExtResource("5_derp")
+shape = SubResource("CircleShape2D_btn")
+action = &"mover_derecha"
+
+[node name="Salto" type="TouchScreenButton" parent="."]
+texture_normal = ExtResource("6_sal")
+texture_pressed = ExtResource("7_salp")
+shape = SubResource("CircleShape2D_btn")
+action = &"saltar"
